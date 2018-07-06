@@ -22,7 +22,31 @@ Welcome to the ET wiki!
 
 - Function
 
+- Void
 
 
 
 
+
+
+## Function
+```
+<return_type> <name>( [<type> <name>,] )
+{
+   <statements>
+}
+```
+such as below codes :
+```
+void test()
+{
+
+}
+```
+------------------
+```
+int name(string name)
+{
+return 5;
+}
+```
