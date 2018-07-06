@@ -10,12 +10,17 @@ Welcome to the ET wiki!
 
 ## Types
 
-- int
-- float
-- char
-- string
-- bool
-- function
+- Int
+
+- Float
+
+- Char
+
+- String
+
+- Bool
+
+- Function
 
 
 
