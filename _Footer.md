@@ -1,0 +1,1 @@
+Copyright © 2012 - 2018 «**ET** development team» , All rights reserved.
