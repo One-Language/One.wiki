@@ -85,3 +85,12 @@ int name(string name)
    return 5;
 }
 ```
+
+## Hello World
+
+```
+void main()
+{
+   print "Hello, World!";
+}
+```
