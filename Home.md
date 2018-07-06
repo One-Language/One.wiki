@@ -26,7 +26,15 @@ Welcome to the ET wiki!
 
 
 
-
+## Variable
+```
+<type> <name> [=<value>] ;
+```
+such as below codes :
+```
+string name;
+int age=53;
+```
 
 
 ## Function
