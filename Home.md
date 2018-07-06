@@ -8,6 +8,33 @@ Welcome to the ET wiki!
 
 # Getting started
 
+## Comment
+
+### One-Line
+The "one-line" comment styles only comment to the end of the line or the current block of code.
+
+such as below codes :
+```
+//here is a one-line comment.
+//programmer : name
+//date : 2012
+```
+
+### Multi-Line
+The "multi-line" comment styles start of `/*` and end of `*/`.
+
+such as below codes :
+```
+/*
+ Programmer : Name
+ Date : 2013
+*/
+/*
+ * Programmer : Name
+ * Date : 2013
+ */
+```
+
 ## Types
 
 - Int
@@ -37,6 +64,7 @@ int age=53;
 ```
 
 
+
 ## Function
 ```
 <return_type> <name>( [<type> <name>,] )
@@ -53,6 +81,6 @@ void test()
 
 int name(string name)
 {
-return 5;
+   return 5;
 }
 ```
