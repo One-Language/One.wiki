@@ -55,6 +55,8 @@ such as below codes :
 
 - Float64
 
+- Null
+
 - Char
 
 - String
