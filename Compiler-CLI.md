@@ -25,3 +25,9 @@ $ et version
 ET Version 0.8.2 (X86_64 Linux)
 ```
 
+
+$ et build <wrong path filename>
+-------------------------------
+```
+Can not access to this file input!
+```
