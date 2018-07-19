@@ -53,7 +53,7 @@ _Goal_ : Compare the two-character.
 ### char.repeat()
 _Argument(s)_ : 
 1. input(char)
-2. time(size)
+2. time(usize)
 
 _Return_ : char
 
@@ -110,11 +110,25 @@ _Goal_ : Search a string in string.
 ### string.replace()
 _Argument(s)_ : 
 1. input(string)
-2. time(size)
+2. search(char)
+3. replace(char)
 
 _Return_ : string
 
-_Goal_ : Repeat a string.
+_Goal_ : Repeat a character to another character in a text.
+
+---------------------
+
+
+### string.replaces()
+_Argument(s)_ : 
+1. input(string)
+2. search(string)
+3. replace(string)
+
+_Return_ : string
+
+_Goal_ : Repeat a string to another string in a text.
 
 ---------------------
 
@@ -168,7 +182,7 @@ _Goal_ : Getting a limited part of a text string.(begin from 0)
 _Argument(s)_ : 
 1. input(string)
 
-_Return_ : size
+_Return_ : usize
 
 _Goal_ : Calculate the string length
 
@@ -178,7 +192,7 @@ _Goal_ : Calculate the string length
 _Argument(s)_ : 
 1. input(string)
 
-_Return_ : size
+_Return_ : usize
 
 _Goal_ : Calculate the string length(support UTF-8 characters)
 
