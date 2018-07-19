@@ -29,6 +29,8 @@ Welcome to the ET wiki!
 
 - Size
 
+- USize
+
 - Float32
 
 - Float64
