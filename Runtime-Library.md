@@ -193,3 +193,12 @@ _Return_ : char[]
 _Goal_ : Convert string into characters array.
 
 
+
+
+## Math
+
+### math.sin()
+### math.cos()
+### math.tan()
+### math.cot()
+
