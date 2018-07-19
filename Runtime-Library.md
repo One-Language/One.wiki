@@ -141,8 +141,31 @@ _Goal_ : Compare the two-string.
 
 ### string.sub()
 ### string.length()
-### string.lengths()
-### string.chars()
+_Argument(s)_ : 
+1. input(string)
 
+_Return_ : uint64
+
+_Goal_ : Calculate the string length
+
+-----------------------------
+
+### string.lengths()
+_Argument(s)_ : 
+1. input(string)
+
+_Return_ : uint64
+
+_Goal_ : Calculate the string length(support UTF-8 characters)
+
+-----------------------------
+
+### string.chars()
+_Argument(s)_ : 
+1. input(string)
+
+_Return_ : char[]
+
+_Goal_ : Convert string into characters array.
 
 
