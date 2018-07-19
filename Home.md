@@ -8,6 +8,46 @@ Welcome to the ET wiki!
 
 # Getting started
 
+
+## Types
+
+- UInt8
+
+- UInt16
+
+- UInt32
+
+- UInt64
+
+- Int8
+
+- Int16
+
+- Int32
+
+- Int64
+
+- Size
+
+- Float32
+
+- Float64
+
+- Null
+
+- Char
+
+- String
+
+- Bool
+
+- Function
+
+- Void
+
+
+
+
 ## Comment
 
 ### One-Line
@@ -34,40 +74,6 @@ such as below codes :
  * Date : 2013
  */
 ```
-
-## Types
-
-- UInt8
-- UInt16
-- UInt32
-- UInt64
-
-- Int8
-
-- Int16
-
-- Int32
-
-- Int64
-
-
-- Float32
-
-- Float64
-
-- Null
-
-- Char
-
-- String
-
-- Bool
-
-- Function
-
-- Void
-
-
 
 ## Variable
 ```
