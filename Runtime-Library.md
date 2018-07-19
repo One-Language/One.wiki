@@ -53,7 +53,7 @@ _Goal_ : Compare the two-character.
 ### char.repeat()
 _Argument(s)_ : 
 1. input(char)
-2. time(uint64)
+2. time(size)
 
 _Return_ : char
 
@@ -110,7 +110,7 @@ _Goal_ : Search a string in string.
 ### string.replace()
 _Argument(s)_ : 
 1. input(string)
-2. time(uint64)
+2. time(size)
 
 _Return_ : string
 
@@ -155,7 +155,7 @@ _Goal_ : Getting a limited part of a text string.(begin from $from)
 ### string.limit()
 _Argument(s)_ : 
 1. input(string)
-2. length(uint64)
+2. length(size)
 
 _Return_ : string
 
@@ -168,7 +168,7 @@ _Goal_ : Getting a limited part of a text string.(begin from 0)
 _Argument(s)_ : 
 1. input(string)
 
-_Return_ : uint64
+_Return_ : size
 
 _Goal_ : Calculate the string length
 
@@ -178,7 +178,7 @@ _Goal_ : Calculate the string length
 _Argument(s)_ : 
 1. input(string)
 
-_Return_ : uint64
+_Return_ : size
 
 _Goal_ : Calculate the string length(support UTF-8 characters)
 
