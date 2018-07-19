@@ -1,0 +1,148 @@
+The _ET_ runtime library is not dependent on another runtime libraries.(such as C,..)
+
+
+# Librarys
+
+## Char
+### char.upper()
+_Argument(s)_ : 
+1. input(char)
+
+_Return_ : char
+
+_Goal_ : can convert your character into uppercase letter.
+
+
+-------------------------
+
+### char.lower()
+_Argument(s)_ : 
+1. input(char)
+
+_Return_ : char
+
+_Goal_ : can convert your character into lowercase letter.
+
+
+-------------------------
+
+### char.equal()
+_Argument(s)_ : 
+1. first-input(char)
+1. second-input(char)
+
+_Return_ : bool
+
+_Goal_ : Examines the two-character equality.
+
+-------------------------
+
+
+### char.compare()
+_Argument(s)_ : 
+1. first-input(char)
+1. second-input(char)
+
+_Return_ : int8
+
+_Goal_ : Compare the two-character.
+
+
+-------------------------
+
+### char.repeat()
+_Argument(s)_ : 
+1. input(char)
+1. time(uint64)
+
+_Return_ : char
+
+_Goal_ : Repeat a character.
+
+
+
+## String
+### string.upper()
+_Argument(s)_ : 
+1. input(string)
+
+_Return_ : string
+
+_Goal_ : can convert your string into uppercase letters.
+
+
+-------------------------
+
+### string.lower()
+_Argument(s)_ : 
+1. input(string)
+
+_Return_ : string
+
+_Goal_ : can convert your string into lowercase letters.
+
+
+-------------------------
+
+### string.search()
+_Argument(s)_ : 
+1. input(string)
+1. search(char)
+
+_Return_ : bool
+
+_Goal_ : Search a char in string.
+
+---------------------
+
+
+### string.searchs()
+_Argument(s)_ : 
+1. input(string)
+1. search(string)
+
+_Return_ : bool
+
+_Goal_ : Search a string in string.
+
+---------------------
+
+### string.replace()
+_Argument(s)_ : 
+1. input(string)
+1. time(uint64)
+
+_Return_ : string
+
+_Goal_ : Repeat a string.
+
+---------------------
+
+
+### string.equal()
+_Argument(s)_ : 
+1. first-input(string)
+1. second-input(string)
+
+_Return_ : bool
+
+_Goal_ : Examines the two-string equality.
+
+---------------------
+
+### string.compare()
+_Argument(s)_ : 
+1. first-input(string)
+1. second-input(string)
+
+_Return_ : bool
+
+_Goal_ : Compare the two-string.
+
+### string.sub()
+### string.length()
+### string.lengths()
+### string.chars()
+
+
+
