@@ -13,10 +13,13 @@
 
 # Mother Tags
 - box
+- section
 - header
+- footer
 - list
 - item
 - style
+- bold
 
 [MORE]
 
