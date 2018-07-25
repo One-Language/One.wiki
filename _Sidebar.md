@@ -6,3 +6,4 @@ Contents
 + [Getting started](./#getting-started)
 + [Compiler CLI](./Compiler-CLI)
 + [Runtime Library](./Runtime-Library)
++ [GUI Tags](./GUI-Tags)
