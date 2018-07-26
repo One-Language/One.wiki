@@ -37,8 +37,6 @@ Welcome to the ET wiki!
 
 - Float80
 
-- Null
-
 - Char
 
 - String
