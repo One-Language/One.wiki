@@ -35,6 +35,8 @@ Welcome to the ET wiki!
 
 - Float64
 
+- Float80
+
 - Null
 
 - Char
@@ -44,8 +46,6 @@ Welcome to the ET wiki!
 - Bool
 
 - Function
-
-- Void
 
 
 
