@@ -1,4 +1,6 @@
 # Inline Tags 
+Supports single value.
+
 - title
 - description
 - keyword
@@ -7,11 +9,15 @@
 [MORE]
 
 # Single Tags
+Supports arguments.
+
 - image
 
 [MORE]
 
 # Mother Tags
+Supports arguments and contents.
+
 - box
 - section
 - header
