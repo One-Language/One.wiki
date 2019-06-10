@@ -46,7 +46,11 @@
 
 > & usage:
 - et command [arguments]
-- The commands are:
+
+> & et command 
+- The commands are: build , compile , user , version , print , version
+
+> & command 
 
 > build       - compile  - user 
 - version     - print    - version
@@ -58,7 +62,7 @@
 
 ### & et version
 #
-```
+```python
 ET Version 0.8.2 (X86_64 Linux)
 ```
 
@@ -67,7 +71,7 @@ ET Version 0.8.2 (X86_64 Linux)
 
 ### & et build "wrong path filename"
 #
-```
+```python
 Can not access to this file input!
 ```
 
