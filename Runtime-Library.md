@@ -1,11 +1,7 @@
 <br>
 <br>
 
-### Runtime Library
-
-#
-
- The **ET runtime library** is not dependent on another runtime libraries.(such as C,..)
+#### The **ET runtime library** is not dependent on another runtime libraries.(such as C,..)
 
 <br>
 <br>
