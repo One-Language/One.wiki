@@ -29,7 +29,7 @@
 
 ```python
 
-/usr/local/bin/et 
+c:/et/et.exe 
 
 ```
 
