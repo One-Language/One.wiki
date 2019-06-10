@@ -4,10 +4,15 @@ Welcome to the ET wiki!
 **ET** is an open source _system programming language_ that easy to build , reliable, and efficient, performance software.
 
 
-
+<br>
+<br>
 
 # Getting started
 
+
+
+<br>
+<br>
 
 ## Types
 
@@ -48,7 +53,16 @@ Welcome to the ET wiki!
 
 
 
+
+<br>
+<br>
+
 ## Comment
+
+
+
+<br>
+<br>
 
 ### One-Line
 The "one-line" comment styles only comment to the end of the line or the current block of code.
@@ -59,6 +73,11 @@ such as below codes :
 //programmer : name
 //date : 2012
 ```
+
+
+
+<br>
+<br>
 
 ### Multi-Line
 The "multi-line" comment styles start of `/*` and end of `*/`.
@@ -75,6 +94,11 @@ such as below codes :
  */
 ```
 
+
+
+<br>
+<br>
+
 ## Variable
 ```
 <type> <name> [=<value>] ;
@@ -87,6 +111,10 @@ int age=53;
 ```
 
 
+
+
+<br>
+<br>
 
 ## Function
 ```
@@ -108,6 +136,11 @@ int name(string name)
 }
 ```
 
+
+
+<br>
+<br>
+
 ## Hello World
 
 ```
@@ -116,3 +149,8 @@ void main()
    print "Hello, World!";
 }
 ```
+
+
+
+<br>
+<br>
