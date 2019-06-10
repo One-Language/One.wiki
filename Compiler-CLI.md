@@ -4,8 +4,33 @@
 ### & which et
 #
 
-```
+**Gnu/Linux**
+
+```python
+ /usr/local/bin/et 
+
+   ```
+
+<br>
+<br>
+
+**Mac**
+
+```python 
+
 /usr/local/bin/et
+
+```
+
+<br>
+<br>
+
+**Windows**
+
+```python
+
+/usr/local/bin/et 
+
 ```
 
 <br>
@@ -13,17 +38,19 @@
 
 ### & et help
 #
-```
-ET is a System Programming Language.
 
-Usage:
+```markdown
 
-    et command [arguments]
+> & 
+- ET is a System Programming Language.
 
-The commands are:
+> & usage:
+- et command [arguments]
+- The commands are:
 
-    build       compile
-    version     print version
+> build       - compile  - user 
+- version     - print    - version
+
 ```
 
 <br>
