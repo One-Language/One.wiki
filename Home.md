@@ -1,14 +1,13 @@
 Welcome to the ET wiki!
 
 
-**ET** is an open source _system programming language_ that easy to build , reliable, and efficient, performance software.
+**ET** is an open source _system programming language_ that makes it easy to build reliable, efficient and performant software.
 
 
 <br>
 <br>
 
 # Getting started
-
 
 
 <br>
