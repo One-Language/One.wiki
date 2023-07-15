@@ -1,7 +1,7 @@
-Welcome to the ET wiki!
+Welcome to the One wiki!
 
 
-**ET** is an open source _system programming language_ that makes it easy to build reliable, efficient and performant software.
+**One** is an open source _system programming language_ that makes it easy to build reliable, efficient and performant software.
 
 
 <br>
