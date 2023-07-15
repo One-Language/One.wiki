@@ -1,1 +1,1 @@
-Copyright © 2012 - 2018 «**ET** development team» , All rights reserved.
+Copyright © 2012 - 2023 «**One** development team» , All rights reserved.
