@@ -3,7 +3,7 @@ The **ET runtime library** is not dependent on another runtime libraries.(such a
 <br>
 <br>
 
-### Char
+## Char
 
 ### char.upper()
 
